@@ -2,6 +2,10 @@
 
 An MCP server that provides Unix command documentation directly within Claude conversations.
 
+<a href="https://glama.ai/mcp/servers/@tizee/mcp-unix-manual">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@tizee/mcp-unix-manual/badge" alt="Unix Manual Server MCP server" />
+</a>
+
 ## Features
 
 - **Get command documentation**: Retrieve help pages, man pages, and usage information for Unix commands
